@@ -1,4 +1,4 @@
 # Table of Contents
-  * [[Starting Guide]]
+  * [[Starting guide]]
   * [[JSON format]]
   * [[There's a bug!]]
