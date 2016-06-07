@@ -18,7 +18,9 @@
 16. Game selector - click or scroll to select a game.
 17. Version checker - tells you if your version differs or not (this screenshot was taken in a development build, which is why the version is ahead.)
 
-Controls:
+***
+
+**Controls:**
 
 These controls may look daunting at first, but are really simple to use.
 Most of the controls are mouse-based. Mastering these makes you efficient!
